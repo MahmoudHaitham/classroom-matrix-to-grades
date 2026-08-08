@@ -1,0 +1,11 @@
+$ python matrix_to_grades.py -i classroom_assignments_matrix.xlsx
+
+Wrote: classroom_assignments_grades.xlsx
+Sheet: Assignment name and grade
+Used colored .xlsx rules: red -> 0; green -> Missing band using 8.0 h
+Columns: Student name + Registration number + 7 assignment grade(s)
+
+Sample output row:
+  Student name          | Registration number | Sheet 1 | Sheet 2
+  Ahmed Amr             | 221000123           | 1.0     | 0.5
+  Mohamed Abdelaziz     | 221000456           | 0.0     | 0.0
